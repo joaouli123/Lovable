@@ -1,0 +1,19 @@
+# Extensão Chrome Lovable
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Backups e arquivos temporários
+*.backup
+*.bak
+*.original*
+popup.original-heavy.js
+popup.backup-before-full-rewrite.js
+keyAuthService.original-backup.js
+
+# Credenciais (NUNCA FAZER COMMIT!)
+backend/.env
+backend/.env.*
+
+# Arquivos de configuração pessoal
+*.code-workspace
